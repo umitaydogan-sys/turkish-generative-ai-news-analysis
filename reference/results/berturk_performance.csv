@@ -1,0 +1,3 @@
+﻿model,split,accuracy,macro_precision,macro_recall,macro_f1,weighted_f1,reference_labels
+BERTurk_frozen_encoder_logistic_probe,validation,0.2518518518518518,0.2600777963007065,0.4442052313883299,0.23053381012881458,0.19688130110510924,provisional_weak_supervision_not_human_gold
+BERTurk_frozen_encoder_logistic_probe,test,0.24444444444444444,0.23071158008658008,0.3668087311749283,0.19625934098758668,0.23296577801268817,provisional_weak_supervision_not_human_gold

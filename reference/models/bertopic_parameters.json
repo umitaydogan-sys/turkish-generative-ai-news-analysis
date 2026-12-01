@@ -1,0 +1,30 @@
+{
+  "created_at_utc": "2026-07-26T10:31:21.888996+00:00",
+  "embedding_model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "embedding_dimension": 384,
+  "documents": 1913,
+  "document_unit": "news headline",
+  "umap": {
+    "n_neighbors": 15,
+    "n_components": 5,
+    "min_dist": 0.0,
+    "metric": "cosine",
+    "random_state": 20260726
+  },
+  "hdbscan": {
+    "min_cluster_size": 19,
+    "min_samples": 5,
+    "metric": "euclidean",
+    "cluster_selection_method": "eom"
+  },
+  "vectorizer": {
+    "ngram_range": [
+      1,
+      2
+    ],
+    "min_df": 3,
+    "max_df": 0.9,
+    "stopword_count": 59
+  },
+  "python": "3.11.9"
+}

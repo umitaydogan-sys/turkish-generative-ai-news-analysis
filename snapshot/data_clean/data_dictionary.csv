@@ -1,0 +1,88 @@
+﻿dataset,field,pandas_dtype_observed,description,shareability
+news_corpus_clean.csv,record_id,object,Deterministic short SHA-256 identifier for a discovery record.,shareable metadata/derived value
+news_corpus_clean.csv,title,object,Normalized news headline; copyrighted full text is not distributed.,shareable metadata/derived value
+news_corpus_clean.csv,publication_date,object,Publication date in ISO 8601 format.,shareable metadata/derived value
+news_corpus_clean.csv,source_name,object,Publisher name supplied by Google News RSS.,shareable metadata/derived value
+news_corpus_clean.csv,source_domain,object,Normalized publisher domain.,shareable metadata/derived value
+news_corpus_clean.csv,url,object,Discovery URL (usually a Google News redirect).,shareable metadata/derived value
+news_corpus_clean.csv,google_news_url,object,Pipeline field documented by the generating script.,shareable metadata/derived value
+news_corpus_clean.csv,source_home_url,object,Pipeline field documented by the generating script.,shareable metadata/derived value
+news_corpus_clean.csv,language,object,Discovery-feed language label.,shareable metadata/derived value
+news_corpus_clean.csv,query_term,object,Search-query family that discovered the record.,shareable metadata/derived value
+news_corpus_clean.csv,retrieval_date,object,UTC retrieval date.,shareable metadata/derived value
+news_corpus_clean.csv,retrieval_timestamp_utc,object,Pipeline field documented by the generating script.,shareable metadata/derived value
+news_corpus_clean.csv,discovery_source,object,Pipeline field documented by the generating script.,shareable metadata/derived value
+news_corpus_clean.csv,article_type,object,Conservative content-type descriptor.,shareable metadata/derived value
+news_corpus_clean.csv,raw_text_available,object,Whether locally extracted full text was available.,shareable metadata/derived value
+news_corpus_clean.csv,raw_text,float64,Pipeline field documented by the generating script.,local-only derived metadata
+news_corpus_clean.csv,title_raw,object,Pipeline field documented by the generating script.,shareable metadata/derived value
+news_corpus_clean.csv,relevance_pass,bool,Pipeline field documented by the generating script.,shareable metadata/derived value
+news_corpus_clean.csv,relevance_reason,object,Pipeline field documented by the generating script.,shareable metadata/derived value
+news_corpus_clean.csv,language_pass,bool,Pipeline field documented by the generating script.,shareable metadata/derived value
+news_corpus_clean.csv,language_reason,object,Pipeline field documented by the generating script.,shareable metadata/derived value
+news_corpus_clean.csv,date_pass,bool,Pipeline field documented by the generating script.,shareable metadata/derived value
+news_corpus_clean.csv,title_length_pass,bool,Pipeline field documented by the generating script.,shareable metadata/derived value
+news_corpus_clean.csv,inclusion_status,object,"Included, pending, or excluded status.",shareable metadata/derived value
+news_corpus_clean.csv,exclusion_reason,object,Primary documented exclusion reason.,shareable metadata/derived value
+news_corpus_clean.csv,cleaned_text,object,NFC-normalized analysis unit; headline in the shared corpus.,shareable metadata/derived value
+news_corpus_clean.csv,word_count,int64,Headline token count.,shareable metadata/derived value
+news_corpus_clean.csv,duplicate_group,object,Exact/near-title duplicate component identifier.,shareable metadata/derived value
+news_corpus_clean.csv,original_url,object,Decoded publisher URL where resolution was attempted.,shareable metadata/derived value
+news_corpus_clean.csv,decode_status,object,Pipeline field documented by the generating script.,shareable metadata/derived value
+news_corpus_clean.csv,robots_allowed,object,Pipeline field documented by the generating script.,shareable metadata/derived value
+news_corpus_clean.csv,robots_note,object,Pipeline field documented by the generating script.,shareable metadata/derived value
+news_corpus_clean.csv,http_status,float64,Pipeline field documented by the generating script.,shareable metadata/derived value
+news_corpus_clean.csv,final_url,object,Pipeline field documented by the generating script.,shareable metadata/derived value
+news_corpus_clean.csv,fulltext_word_count,float64,Token count of local-only extracted text.,shareable metadata/derived value
+news_corpus_clean.csv,fulltext_sha256,object,"Hash of local-only extracted text, when available.",shareable metadata/derived value
+news_corpus_clean.csv,extraction_error,float64,Pipeline field documented by the generating script.,shareable metadata/derived value
+news_corpus_clean.csv,retrieved_at_utc,object,Pipeline field documented by the generating script.,shareable metadata/derived value
+frame_coded_dataset.csv,record_id,object,Deterministic short SHA-256 identifier for a discovery record.,shareable metadata/derived value
+frame_coded_dataset.csv,title,object,Normalized news headline; copyrighted full text is not distributed.,shareable metadata/derived value
+frame_coded_dataset.csv,publication_date,object,Publication date in ISO 8601 format.,shareable metadata/derived value
+frame_coded_dataset.csv,source_name,object,Publisher name supplied by Google News RSS.,shareable metadata/derived value
+frame_coded_dataset.csv,source_domain,object,Normalized publisher domain.,shareable metadata/derived value
+frame_coded_dataset.csv,url,object,Discovery URL (usually a Google News redirect).,shareable metadata/derived value
+frame_coded_dataset.csv,google_news_url,object,Pipeline field documented by the generating script.,shareable metadata/derived value
+frame_coded_dataset.csv,source_home_url,object,Pipeline field documented by the generating script.,shareable metadata/derived value
+frame_coded_dataset.csv,language,object,Discovery-feed language label.,shareable metadata/derived value
+frame_coded_dataset.csv,query_term,object,Search-query family that discovered the record.,shareable metadata/derived value
+frame_coded_dataset.csv,retrieval_date,object,UTC retrieval date.,shareable metadata/derived value
+frame_coded_dataset.csv,retrieval_timestamp_utc,object,Pipeline field documented by the generating script.,shareable metadata/derived value
+frame_coded_dataset.csv,discovery_source,object,Pipeline field documented by the generating script.,shareable metadata/derived value
+frame_coded_dataset.csv,article_type,object,Conservative content-type descriptor.,shareable metadata/derived value
+frame_coded_dataset.csv,raw_text_available,object,Whether locally extracted full text was available.,shareable metadata/derived value
+frame_coded_dataset.csv,raw_text,float64,Pipeline field documented by the generating script.,local-only derived metadata
+frame_coded_dataset.csv,title_raw,object,Pipeline field documented by the generating script.,shareable metadata/derived value
+frame_coded_dataset.csv,relevance_pass,bool,Pipeline field documented by the generating script.,shareable metadata/derived value
+frame_coded_dataset.csv,relevance_reason,object,Pipeline field documented by the generating script.,shareable metadata/derived value
+frame_coded_dataset.csv,language_pass,bool,Pipeline field documented by the generating script.,shareable metadata/derived value
+frame_coded_dataset.csv,language_reason,object,Pipeline field documented by the generating script.,shareable metadata/derived value
+frame_coded_dataset.csv,date_pass,bool,Pipeline field documented by the generating script.,shareable metadata/derived value
+frame_coded_dataset.csv,title_length_pass,bool,Pipeline field documented by the generating script.,shareable metadata/derived value
+frame_coded_dataset.csv,inclusion_status,object,"Included, pending, or excluded status.",shareable metadata/derived value
+frame_coded_dataset.csv,exclusion_reason,float64,Primary documented exclusion reason.,shareable metadata/derived value
+frame_coded_dataset.csv,cleaned_text,object,NFC-normalized analysis unit; headline in the shared corpus.,shareable metadata/derived value
+frame_coded_dataset.csv,word_count,int64,Headline token count.,shareable metadata/derived value
+frame_coded_dataset.csv,duplicate_group,object,Exact/near-title duplicate component identifier.,shareable metadata/derived value
+frame_coded_dataset.csv,year,int64,Pipeline field documented by the generating script.,shareable metadata/derived value
+frame_coded_dataset.csv,quarter,int64,Pipeline field documented by the generating script.,shareable metadata/derived value
+frame_coded_dataset.csv,stratum,object,Pipeline field documented by the generating script.,shareable metadata/derived value
+frame_coded_dataset.csv,frame_label,object,Deterministic provisional weak label; not human coding.,shareable metadata/derived value
+frame_coded_dataset.csv,frame_label_tr,object,Turkish display name for the provisional weak label.,shareable metadata/derived value
+frame_coded_dataset.csv,label_confidence,float64,Rule-based heuristic score; not calibrated probability.,shareable metadata/derived value
+frame_coded_dataset.csv,label_evidence_patterns,object,Pipeline field documented by the generating script.,shareable metadata/derived value
+frame_coded_dataset.csv,coding_status,object,Explicit provenance of the label.,shareable metadata/derived value
+frame_coded_dataset.csv,coder_id,object,Identifier of the deterministic labelling routine.,shareable metadata/derived value
+frame_coded_dataset.csv,human_validated,bool,Whether a human has validated the assigned frame.,shareable metadata/derived value
+frame_coded_dataset.csv,split,object,Train/validation/test assignment using seed 20260726.,shareable metadata/derived value
+frame_coded_dataset.csv,original_url,object,Decoded publisher URL where resolution was attempted.,shareable metadata/derived value
+frame_coded_dataset.csv,decode_status,object,Pipeline field documented by the generating script.,shareable metadata/derived value
+frame_coded_dataset.csv,robots_allowed,object,Pipeline field documented by the generating script.,shareable metadata/derived value
+frame_coded_dataset.csv,robots_note,object,Pipeline field documented by the generating script.,shareable metadata/derived value
+frame_coded_dataset.csv,http_status,float64,Pipeline field documented by the generating script.,shareable metadata/derived value
+frame_coded_dataset.csv,final_url,object,Pipeline field documented by the generating script.,shareable metadata/derived value
+frame_coded_dataset.csv,fulltext_word_count,float64,Token count of local-only extracted text.,shareable metadata/derived value
+frame_coded_dataset.csv,fulltext_sha256,object,"Hash of local-only extracted text, when available.",shareable metadata/derived value
+frame_coded_dataset.csv,extraction_error,float64,Pipeline field documented by the generating script.,shareable metadata/derived value
+frame_coded_dataset.csv,retrieved_at_utc,object,Pipeline field documented by the generating script.,shareable metadata/derived value

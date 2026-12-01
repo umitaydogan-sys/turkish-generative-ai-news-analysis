@@ -1,0 +1,13 @@
+{
+  "created_at_utc": "2026-07-26T10:38:55.881147+00:00",
+  "model": "dbmdz/distilbert-base-turkish-cased",
+  "architecture": "frozen DistilBERTurk mean-pooled encoder + logistic regression probe",
+  "fine_tuned": false,
+  "max_length": 128,
+  "pooling": "attention-mask-aware mean pooling, L2 normalized",
+  "seed": 20260726,
+  "device": "cpu",
+  "torch": "2.11.0+cpu",
+  "python": "3.11.9",
+  "label_status": "provisional weak supervision; no human gold standard"
+}

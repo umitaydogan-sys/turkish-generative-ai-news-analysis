@@ -1,0 +1,11 @@
+﻿,culture_creativity,economic_opportunity,education_learning,ethics_rights,other_mixed,regulation_governance,science_health,security_misinformation,technological_innovation,work_employment
+culture_creativity,3,0,0,0,4,0,0,0,0,0
+economic_opportunity,0,7,0,0,2,1,0,0,0,1
+education_learning,0,0,0,0,3,0,0,0,0,1
+ethics_rights,0,0,0,1,2,0,0,0,0,0
+other_mixed,2,0,5,0,43,3,2,2,6,8
+regulation_governance,0,0,0,0,2,0,0,0,1,1
+science_health,0,1,0,0,0,0,2,0,0,0
+security_misinformation,0,0,0,0,0,0,0,1,0,0
+technological_innovation,1,0,0,0,7,0,0,0,12,0
+work_employment,0,0,0,0,6,1,1,1,1,1

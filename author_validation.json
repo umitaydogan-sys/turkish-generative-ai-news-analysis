@@ -1,0 +1,15 @@
+{
+  "author": "Ümit Aydoğan",
+  "author_review_confirmed_date": "2026-12-01",
+  "reviewed_and_validated": [
+    "data_collection_code",
+    "analysis_code",
+    "data_collection_and_analysis_process",
+    "generated_outputs",
+    "manuscript_results"
+  ],
+  "code_development_and_execution_tool": "OpenAI Codex",
+  "scientific_responsibility": "author",
+  "human_frame_annotation_records_in_recorded_run": 0,
+  "note": "Author review of the study is distinct from independent human frame annotation. Historical snapshot flags are retained unchanged."
+}

@@ -1,0 +1,11 @@
+﻿model,class,precision,recall,f1,support
+tfidf_linear_svm,culture_creativity,0.5,0.42857142857142855,0.46153846153846156,7
+tfidf_linear_svm,economic_opportunity,0.875,0.6363636363636364,0.7368421052631579,11
+tfidf_linear_svm,education_learning,0.0,0.0,0.0,4
+tfidf_linear_svm,ethics_rights,1.0,0.3333333333333333,0.5,3
+tfidf_linear_svm,other_mixed,0.6231884057971014,0.6056338028169014,0.6142857142857143,71
+tfidf_linear_svm,regulation_governance,0.0,0.0,0.0,4
+tfidf_linear_svm,science_health,0.4,0.6666666666666666,0.5,3
+tfidf_linear_svm,security_misinformation,0.25,1.0,0.4,1
+tfidf_linear_svm,technological_innovation,0.6,0.6,0.6,20
+tfidf_linear_svm,work_employment,0.08333333333333333,0.09090909090909091,0.08695652173913043,11

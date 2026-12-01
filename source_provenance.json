@@ -1,0 +1,93 @@
+{
+  "description": "Original executed research sources preserved byte-for-byte. New tools and documentation describe publication/replay without changing analytical algorithms.",
+  "scripts": [
+    {
+      "path": "scripts/01_download_data.py",
+      "original_sha256": "6d9c6781b355fd5a56678a75202b9c62976232207319b508d0575bab10df9aca"
+    },
+    {
+      "path": "scripts/02_clean_data.py",
+      "original_sha256": "9f5849a75a4bd58deeed47646492e3ec59b5b6f27619dfccbf7a783f111d1770"
+    },
+    {
+      "path": "scripts/03_deduplicate.py",
+      "original_sha256": "6d1962c62bcbacf54cdc9719fb5c6c282e4d5740dd40bb3c7e009999e36ceec4"
+    },
+    {
+      "path": "scripts/04_sample_and_code.py",
+      "original_sha256": "30a11f956f00e549d4a79e22ba1c0b494925a9d03895105525ae050a502c2b1f"
+    },
+    {
+      "path": "scripts/04b_resolve_articles.py",
+      "original_sha256": "a2af0d6a3fc2b5ab5306fd687bf558bf158400a8eb8c8d86d94c89f66fb174b1"
+    },
+    {
+      "path": "scripts/05_descriptive_analysis.py",
+      "original_sha256": "666568234d52606d2bdf0ba95080c068798792a417071a105b556834498f8743"
+    },
+    {
+      "path": "scripts/06_topic_modeling.py",
+      "original_sha256": "e758d17d077d12bc59709ea47a7d1dfcec8160b83daecbda8b6cc8702ea9a964"
+    },
+    {
+      "path": "scripts/06b_review_topic_labels.py",
+      "original_sha256": "4d01ce8c6ebd89ce4ada611c2e38d0e4859e72ba1e2ad26cfe50f9422bef32ed"
+    },
+    {
+      "path": "scripts/07_train_baselines.py",
+      "original_sha256": "c801c3b8e8d11d81b0e3e54eaaecf675f0a8ffa4fd286d17d7f3e002766b8259"
+    },
+    {
+      "path": "scripts/08_train_berturk.py",
+      "original_sha256": "643e43e7d8413996d218adb2cce634f3890a801f6a3ff1416b610295ba5e3f7a"
+    },
+    {
+      "path": "scripts/09_evaluate_models.py",
+      "original_sha256": "5b37e539c811b57805a18d38cf96b8ba658532a83b8cfb12fbe45b2b4ac1871d"
+    },
+    {
+      "path": "scripts/10_explainability.py",
+      "original_sha256": "51f73c60915518d9c0102b2d430601c05773fc1b0f42368dc280b4ec2ef009c7"
+    },
+    {
+      "path": "scripts/11_generate_tables.py",
+      "original_sha256": "31857d57f8222c7e019f8bc6747d69c4e8dc7f31181ba24a220fe701f41fcc05"
+    },
+    {
+      "path": "scripts/12_generate_figures.py",
+      "original_sha256": "2f1a5aff0027de62c0e4ddce5630d918152433357258b2b1c63caab5af4849ad"
+    },
+    {
+      "path": "scripts/13_consistency_checks.py",
+      "original_sha256": "c0566cdfb9c56a6c82d9dcabfdab5335ee39ecdb700c44c36d4eacf93719f25d"
+    },
+    {
+      "path": "scripts/14_build_documents.py",
+      "original_sha256": "7d7f1815c621960d57a6ab73059c54e20d50a811dff33597aeaca20dd994b0b5"
+    },
+    {
+      "path": "scripts/build_coding_manuals.py",
+      "original_sha256": "95e9e27e1f5a65df2551e47a50e66ae940786d24dad13bbb0ddd298115677711"
+    },
+    {
+      "path": "scripts/config.py",
+      "original_sha256": "36925c3156069aacdaffda24275787dbc13f623dcf8b25b1fd0510ed6908bd44"
+    },
+    {
+      "path": "scripts/finalize_quality_control.py",
+      "original_sha256": "b07c40ece3b7e16a748c6ba95fdf469f0f380e62cfd4b317e5303fb37b0302d7"
+    },
+    {
+      "path": "scripts/render_docx_word.py",
+      "original_sha256": "442a58c242dd987d92fbfe4c6dca1467a1501a4adc0190ec4452e50cbd2b2aab"
+    },
+    {
+      "path": "scripts/render_pdf_pages.py",
+      "original_sha256": "4bbc1e12d6f4498e8533ab98efbe30fbad1e654d59ecc7b04c28b8fe2fe3aef3"
+    },
+    {
+      "path": "scripts/verify_literature.py",
+      "original_sha256": "f4f35a92d5084b4e81279977d8a6ec0688cbea51ccb1d6fc0827b7e59fb596f3"
+    }
+  ]
+}

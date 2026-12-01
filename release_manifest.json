@@ -1,0 +1,419 @@
+{
+  "schema_version": 1,
+  "repository": "https://github.com/umitaydogan-sys/turkish-generative-ai-news-analysis",
+  "prepared_date": "2026-12-01",
+  "version": "1.0.0",
+  "description": "Curated executable code, research documentation, headline metadata and recorded numerical results. Article bodies and weights excluded.",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 80,
+      "sha256": "2b3d2860b776b0031d674b6f8d73f10b35cefeca8586f82a0a7153e69331d612"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 442,
+      "sha256": "be0e06eaa9a93cea45a18f0c6bdc7958fd2009fc729101b66e9226972b9dcf38"
+    },
+    {
+      "path": "author_validation.json",
+      "bytes": 570,
+      "sha256": "96cf364b89628bd2b56fe331607d2613ff7832a66e735cfe492b0e581b3cdccb"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "bytes": 485,
+      "sha256": "c1f72c2b410ff9f6432a5befd0364e251ccab38ab61698d3628e1142ec62efce"
+    },
+    {
+      "path": "docs/DATA.md",
+      "bytes": 4801,
+      "sha256": "bbde9240c0397cbb402976329e639fe2583d80eaf36e57905ee03b9a2a5e8052"
+    },
+    {
+      "path": "docs/LICENSING.md",
+      "bytes": 882,
+      "sha256": "93018d5f65b82f11bdd65d78a342bd2d7a4d387723024c37f7c15aa4a7a5ffa5"
+    },
+    {
+      "path": "docs/METHODS.md",
+      "bytes": 6270,
+      "sha256": "e98912a5ff22c8ae38db90427d1a08a2c26a2313de51657ae9c47a3bf291103f"
+    },
+    {
+      "path": "docs/PROVENANCE.md",
+      "bytes": 3709,
+      "sha256": "5779eff560da919483af4e91ef554163e21c20daa1fcce6b430f7d42a31f4c2b"
+    },
+    {
+      "path": "docs/SCRIPT_REFERENCE.md",
+      "bytes": 11362,
+      "sha256": "89411901852bdbbfe136e5c786bc7903dc26a9dca6813660cf115dbc5d03067e"
+    },
+    {
+      "path": "docs/TROUBLESHOOTING.md",
+      "bytes": 4843,
+      "sha256": "cf9cfa7b3ba10d16722c4f71e78c4487c2800374ec49ee8e51c542920fbce756"
+    },
+    {
+      "path": "docs/USAGE.md",
+      "bytes": 10229,
+      "sha256": "d5662e1af6e104ba15291caffbdec4fd6e27ac9a99d3e3392655ef5fdb17604c"
+    },
+    {
+      "path": "docs/VALIDATION.md",
+      "bytes": 1261,
+      "sha256": "5c525c094974554a2f922a510dcda7e7aef65392226903e9c299a0ed4b14cd5a"
+    },
+    {
+      "path": "README.md",
+      "bytes": 7481,
+      "sha256": "1e6d1c56755e949ed7f4a84218f91ce9d2c4ef7c149b62a79718c59e19ba838e"
+    },
+    {
+      "path": "README.tr.md",
+      "bytes": 12266,
+      "sha256": "1eb13f3f2cb21c5b38419bb1287511778616139efbb85a8a95cd4a0bf05b9655"
+    },
+    {
+      "path": "reference/environment_snapshot.original.txt",
+      "bytes": 1702,
+      "sha256": "fa2bbc61481e57c4bb00aa2b548997a73a0eaddfce903262615f94d56e1f7d0b"
+    },
+    {
+      "path": "reference/models/baseline_parameters.json",
+      "bytes": 283,
+      "sha256": "59d3ba270f497bb6ac37b4c325710bf6585c9ed1d5dc6bab7a87c84cb707626d"
+    },
+    {
+      "path": "reference/models/bertopic_parameters.json",
+      "bytes": 681,
+      "sha256": "761f5f8c9b067539ead2310eee33a8688c54e63e56e8ca711843826ed2282f73"
+    },
+    {
+      "path": "reference/models/berturk_parameters.json",
+      "bytes": 479,
+      "sha256": "46f5867b1b1a63f4a3f905374e3a9cd60d44a0d5895d681bd13aadb2803d8ae2"
+    },
+    {
+      "path": "reference/results/analysis_facts.json",
+      "bytes": 1020,
+      "sha256": "9ecf46107c42ba2ac1acb2c29a75bec6727be1d00c1e1b6b03eb7bdc63c0c274"
+    },
+    {
+      "path": "reference/results/baseline_performance.csv",
+      "bytes": 1078,
+      "sha256": "40c5a999a520207c1e26f7fc34345d678ce573cb66050e28844775d3acc44070"
+    },
+    {
+      "path": "reference/results/baseline_predictions.csv",
+      "bytes": 65595,
+      "sha256": "91f94024d3885a4bbb41aaa32d78bdda2c61f412fd4cf23d33ac03af57374d79"
+    },
+    {
+      "path": "reference/results/berturk_performance.csv",
+      "bytes": 470,
+      "sha256": "4ca3ec864eefa7bb904a319af90fbcbf517d03e0e3d35a5cd8476574b7cd6ebe"
+    },
+    {
+      "path": "reference/results/berturk_predictions.csv",
+      "bytes": 28185,
+      "sha256": "97f9134c82eab25acae20b3240ed7b5ae7b2a4d458213a89a64598d9a1763bae"
+    },
+    {
+      "path": "reference/results/class_level_metrics.csv",
+      "bytes": 743,
+      "sha256": "3527b63876023764744b6b807122e0d20a103611f3bd0d9db62cbd5836b4d723"
+    },
+    {
+      "path": "reference/results/class_level_metrics_all_models.csv",
+      "bytes": 3112,
+      "sha256": "c7fbe0d0d02505006442f1f8b028b96c75c600d7f23321c4326114cd1d864ca8"
+    },
+    {
+      "path": "reference/results/cleaning_stage_counts.csv",
+      "bytes": 168,
+      "sha256": "5d83d56051a41b73f2c5406c875cb9a71cea5b48be3af5cf195933d8888a99ec"
+    },
+    {
+      "path": "reference/results/confusion_matrix.csv",
+      "bytes": 591,
+      "sha256": "10240bbc71aa99e95247fda9a69b4f48da0bbd04c44be675a7647447b5cdca9a"
+    },
+    {
+      "path": "reference/results/corpus_flow_counts.csv",
+      "bytes": 124,
+      "sha256": "907530b00a797dd031f37b93b94182786306169a848929bd68dd25c6f2f6f00b"
+    },
+    {
+      "path": "reference/results/descriptive_by_month.csv",
+      "bytes": 455,
+      "sha256": "073498473bac0b2a3ba97f4e3bf4807f13985ce4fe450532ceb53097bb7a2365"
+    },
+    {
+      "path": "reference/results/descriptive_by_source.csv",
+      "bytes": 14094,
+      "sha256": "f1cabd7409f4919f796767baceb6f6d811b09b3c2e1ff17f14246a15c6ded58b"
+    },
+    {
+      "path": "reference/results/descriptive_by_year.csv",
+      "bytes": 48,
+      "sha256": "ba3c188aa5330ba72da1dc8f72efd1c15d842ebf1f356de3ee434cdc6ef2eced"
+    },
+    {
+      "path": "reference/results/descriptive_statistics.csv",
+      "bytes": 174,
+      "sha256": "9ba446fe0a282a85305e6c3f1170bba74865dd750b3f0fd5ca9404e6881c8002"
+    },
+    {
+      "path": "reference/results/error_analysis.csv",
+      "bytes": 11747,
+      "sha256": "482d28d64a1b2764e7b5c93283c059b07e8f79c55ab55c9169a992baf32aef0c"
+    },
+    {
+      "path": "reference/results/explainability_features.csv",
+      "bytes": 50114,
+      "sha256": "8cc669b91c1359687378ec1b0e9ae12d565d8adaf13e6bbe1df345d4e7620e6f"
+    },
+    {
+      "path": "reference/results/frame_distributions.csv",
+      "bytes": 799,
+      "sha256": "9a06ff145d26f6b7493c4ddf69e3de6d681b9e598bc3bad5f9fd668946d7ff82"
+    },
+    {
+      "path": "reference/results/model_performance.csv",
+      "bytes": 977,
+      "sha256": "04755d9cb868bfc82bb7bb0282cc4952638e69bb9e6e2175a08fbf271d739701"
+    },
+    {
+      "path": "reference/results/provisional_frame_distribution.csv",
+      "bytes": 443,
+      "sha256": "10530bbb942b552f4540aac06be55f88bc6914ab5480198ddb5d57549948ab96"
+    },
+    {
+      "path": "reference/results/statistical_tests.csv",
+      "bytes": 483,
+      "sha256": "1dce07c6e64227dca5c437e50fd6118bb8721ed046dbae41c13e47522cff4a0d"
+    },
+    {
+      "path": "reference/results/topic_document_assignments.csv",
+      "bytes": 237123,
+      "sha256": "111aade9b42902a955c9468a8118644e5ccb95b6b1cfe3e635e0e5a4ec7863d7"
+    },
+    {
+      "path": "reference/results/topic_model_results.csv",
+      "bytes": 13721,
+      "sha256": "de11b7dc8940ad08859471c9143d3171dc3f3a870fb8ebea71cdcc1edff2e153"
+    },
+    {
+      "path": "reference/results/topic_stability.csv",
+      "bytes": 324,
+      "sha256": "9e90ce3dc7cb81f04d95453a84511d9aefad1e85b56d756d01c3f8131f85ad08"
+    },
+    {
+      "path": "release_validation.json",
+      "bytes": 1629,
+      "sha256": "cf26eb97d12ba1bea9863bee64ba03238bd8fc3f722bb9ccfaf0c5046aa02aaa"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 456,
+      "sha256": "e2437b5b4b78f938bd19ee50b983f69f790910e9f59274e7c0b73bfaf28dd1fd"
+    },
+    {
+      "path": "scripts/01_download_data.py",
+      "bytes": 8728,
+      "sha256": "6d9c6781b355fd5a56678a75202b9c62976232207319b508d0575bab10df9aca"
+    },
+    {
+      "path": "scripts/02_clean_data.py",
+      "bytes": 5273,
+      "sha256": "9f5849a75a4bd58deeed47646492e3ec59b5b6f27619dfccbf7a783f111d1770"
+    },
+    {
+      "path": "scripts/03_deduplicate.py",
+      "bytes": 4748,
+      "sha256": "6d1962c62bcbacf54cdc9719fb5c6c282e4d5740dd40bb3c7e009999e36ceec4"
+    },
+    {
+      "path": "scripts/04_sample_and_code.py",
+      "bytes": 6237,
+      "sha256": "30a11f956f00e549d4a79e22ba1c0b494925a9d03895105525ae050a502c2b1f"
+    },
+    {
+      "path": "scripts/04b_resolve_articles.py",
+      "bytes": 8330,
+      "sha256": "a2af0d6a3fc2b5ab5306fd687bf558bf158400a8eb8c8d86d94c89f66fb174b1"
+    },
+    {
+      "path": "scripts/05_descriptive_analysis.py",
+      "bytes": 3860,
+      "sha256": "666568234d52606d2bdf0ba95080c068798792a417071a105b556834498f8743"
+    },
+    {
+      "path": "scripts/06_topic_modeling.py",
+      "bytes": 6541,
+      "sha256": "e758d17d077d12bc59709ea47a7d1dfcec8160b83daecbda8b6cc8702ea9a964"
+    },
+    {
+      "path": "scripts/06b_review_topic_labels.py",
+      "bytes": 4679,
+      "sha256": "4d01ce8c6ebd89ce4ada611c2e38d0e4859e72ba1e2ad26cfe50f9422bef32ed"
+    },
+    {
+      "path": "scripts/07_train_baselines.py",
+      "bytes": 4707,
+      "sha256": "c801c3b8e8d11d81b0e3e54eaaecf675f0a8ffa4fd286d17d7f3e002766b8259"
+    },
+    {
+      "path": "scripts/08_train_berturk.py",
+      "bytes": 5420,
+      "sha256": "643e43e7d8413996d218adb2cce634f3890a801f6a3ff1416b610295ba5e3f7a"
+    },
+    {
+      "path": "scripts/09_evaluate_models.py",
+      "bytes": 4098,
+      "sha256": "5b37e539c811b57805a18d38cf96b8ba658532a83b8cfb12fbe45b2b4ac1871d"
+    },
+    {
+      "path": "scripts/10_explainability.py",
+      "bytes": 3319,
+      "sha256": "51f73c60915518d9c0102b2d430601c05773fc1b0f42368dc280b4ec2ef009c7"
+    },
+    {
+      "path": "scripts/11_generate_tables.py",
+      "bytes": 10900,
+      "sha256": "31857d57f8222c7e019f8bc6747d69c4e8dc7f31181ba24a220fe701f41fcc05"
+    },
+    {
+      "path": "scripts/12_generate_figures.py",
+      "bytes": 9418,
+      "sha256": "2f1a5aff0027de62c0e4ddce5630d918152433357258b2b1c63caab5af4849ad"
+    },
+    {
+      "path": "scripts/13_consistency_checks.py",
+      "bytes": 12368,
+      "sha256": "c0566cdfb9c56a6c82d9dcabfdab5335ee39ecdb700c44c36d4eacf93719f25d"
+    },
+    {
+      "path": "scripts/14_build_documents.py",
+      "bytes": 206047,
+      "sha256": "7d7f1815c621960d57a6ab73059c54e20d50a811dff33597aeaca20dd994b0b5"
+    },
+    {
+      "path": "scripts/build_coding_manuals.py",
+      "bytes": 12944,
+      "sha256": "95e9e27e1f5a65df2551e47a50e66ae940786d24dad13bbb0ddd298115677711"
+    },
+    {
+      "path": "scripts/config.py",
+      "bytes": 1614,
+      "sha256": "36925c3156069aacdaffda24275787dbc13f623dcf8b25b1fd0510ed6908bd44"
+    },
+    {
+      "path": "scripts/finalize_quality_control.py",
+      "bytes": 16323,
+      "sha256": "b07c40ece3b7e16a748c6ba95fdf469f0f380e62cfd4b317e5303fb37b0302d7"
+    },
+    {
+      "path": "scripts/render_docx_word.py",
+      "bytes": 1532,
+      "sha256": "442a58c242dd987d92fbfe4c6dca1467a1501a4adc0190ec4452e50cbd2b2aab"
+    },
+    {
+      "path": "scripts/render_pdf_pages.py",
+      "bytes": 1442,
+      "sha256": "4bbc1e12d6f4498e8533ab98efbe30fbad1e654d59ecc7b04c28b8fe2fe3aef3"
+    },
+    {
+      "path": "scripts/verify_literature.py",
+      "bytes": 9290,
+      "sha256": "f4f35a92d5084b4e81279977d8a6ec0688cbea51ccb1d6fc0827b7e59fb596f3"
+    },
+    {
+      "path": "snapshot/data_clean/article_resolution_metadata.csv",
+      "bytes": 239019,
+      "sha256": "a01af68a7860d2a43d32c1b3cd77d40a5a6bc5f745b65fd6bb3a936f33275aaa"
+    },
+    {
+      "path": "snapshot/data_clean/data_dictionary.csv",
+      "bytes": 11030,
+      "sha256": "329d15f8a99aa2455c292596a4274fb52b70659b9bf0748d1820f65f411aaca8"
+    },
+    {
+      "path": "snapshot/data_clean/frame_coded_dataset.csv",
+      "bytes": 1315066,
+      "sha256": "2de2dfa23ae5e974a4a7a406456fb10de2fa98908e8c01032fef346288847025"
+    },
+    {
+      "path": "snapshot/data_clean/news_corpus_clean.csv",
+      "bytes": 4296978,
+      "sha256": "9b662f3e286aac343c69e6565fcdd3d846171b218ee1f4d29ee4f6147dc14117"
+    },
+    {
+      "path": "snapshot/data_clean/news_corpus_clean_pre_dedup.csv",
+      "bytes": 4167753,
+      "sha256": "98812c3670e5c16cc772900703d9bc5ab8cb2d4fbb84dbd6bceb5b7dd505fa64"
+    },
+    {
+      "path": "snapshot/data_raw/news_records_discovered.csv",
+      "bytes": 3185380,
+      "sha256": "003076484f2b0b5c359a20893d032cea2895e346e7e1c947e26a5943367f2355"
+    },
+    {
+      "path": "snapshot/data_sample/human_coding_form.csv",
+      "bytes": 239583,
+      "sha256": "7bfc7c29f4a4c00a1d7a159160527312705214058e154c9d192d1c5836dc6da3"
+    },
+    {
+      "path": "snapshot/data_sample/provisional_frame_sample.csv",
+      "bytes": 1190019,
+      "sha256": "8ba97b2da750051f7879889c347d53c91aac93f1aea218a8649d7866b0917563"
+    },
+    {
+      "path": "snapshot/supplementary/exclusion_log.csv",
+      "bytes": 746282,
+      "sha256": "2ae53654cf5db304c63a2da6280ce36fba0d995f4ee4884a1dddeb9a133461db"
+    },
+    {
+      "path": "snapshot/supplementary/model_parameters.csv",
+      "bytes": 2090,
+      "sha256": "4f1260109d419085bd3cc26ca9165948782436e251557b503ab819d61fd10e15"
+    },
+    {
+      "path": "snapshot/supplementary/search_queries.csv",
+      "bytes": 51316,
+      "sha256": "639bf49449d761d35eddeaa1ad7b709d7cc290265c2d05217678b264ddfea60f"
+    },
+    {
+      "path": "source_provenance.json",
+      "bytes": 3627,
+      "sha256": "d814a6f82f39335c8e6d6951633800d49ad182ccdb2ba74e831d336a5367ee5e"
+    },
+    {
+      "path": "sources/frame_schema.csv",
+      "bytes": 8887,
+      "sha256": "7a28e101025b691ee54358c3c579abcb38be34f04ae1e5dcdf8b7ade52342990"
+    },
+    {
+      "path": "sources/literature_doi_candidates.csv",
+      "bytes": 2077,
+      "sha256": "3df487078f81007ed1632e55bc890c5fced084d580c1455f699e4f8db935ee0d"
+    },
+    {
+      "path": "tools/check_release.py",
+      "bytes": 2754,
+      "sha256": "3ddd3b8aae45e58278fd6d42235c9fdea32a6dc189b79f11c43a44df5f33afa3"
+    },
+    {
+      "path": "tools/create_workdir.py",
+      "bytes": 1366,
+      "sha256": "9ed4c14538bd178ca2d5910f739884dd64bd4e965bcbf011d217d338fbd9f2e2"
+    },
+    {
+      "path": "VERSION",
+      "bytes": 7,
+      "sha256": "4ca8bbd3c595ee306226c6996b32b8d47a900217c55a7ed0cfc868ee444f34f1"
+    }
+  ]
+}

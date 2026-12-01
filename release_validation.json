@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-01",
+  "python_environment": "original project Python 3.11.9 virtual environment",
+  "network_access_performed": false,
+  "fresh_dependency_install_performed": false,
+  "full_topic_or_transformer_fit_performed": false,
+  "steps": [
+    {
+      "script": "02_clean_data.py",
+      "exit_code": 0,
+      "seconds": 3.33
+    },
+    {
+      "script": "03_deduplicate.py",
+      "exit_code": 0,
+      "seconds": 7.08
+    },
+    {
+      "script": "04_sample_and_code.py",
+      "exit_code": 0,
+      "seconds": 4.11
+    },
+    {
+      "script": "05_descriptive_analysis.py",
+      "exit_code": 0,
+      "seconds": 2.39
+    },
+    {
+      "script": "07_train_baselines.py",
+      "exit_code": 0,
+      "seconds": 2.7
+    },
+    {
+      "script": "09_evaluate_models.py",
+      "exit_code": 0,
+      "seconds": 11.56
+    },
+    {
+      "script": "10_explainability.py",
+      "exit_code": 0,
+      "seconds": 2.5
+    },
+    {
+      "script": "11_generate_tables.py",
+      "exit_code": 0,
+      "seconds": 1.78
+    },
+    {
+      "script": "12_generate_figures.py",
+      "exit_code": 0,
+      "seconds": 5.44
+    }
+  ],
+  "comparisons": {
+    "included_headlines": 1913,
+    "weak_labels": 900,
+    "record_label_split_assignments_match": true,
+    "all_models_test_metrics_and_bootstrap_intervals_match_within": 1e-12,
+    "year_month_counts_and_confusion_matrix_match": true,
+    "note": "Transformer predictions and topic outputs were restored from the original results, not refitted. Baseline models were refitted offline."
+  },
+  "passed": true
+}

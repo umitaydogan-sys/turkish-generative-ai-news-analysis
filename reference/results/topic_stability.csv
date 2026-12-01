@@ -1,0 +1,2 @@
+﻿primary_min_cluster_size,alternate_min_cluster_size,primary_topic_count_excluding_outliers,alternate_topic_count_excluding_outliers,primary_outlier_rate,alternate_outlier_rate,shared_non_outlier_records,adjusted_rand_index_shared_non_outliers
+19,29,19,16,0.11813904861474124,0.12963930998431783,1664,0.9628177042006061

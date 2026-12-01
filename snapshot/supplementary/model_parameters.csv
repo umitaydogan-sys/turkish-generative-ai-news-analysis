@@ -1,0 +1,37 @@
+﻿source_file,parameter,value
+bertopic_parameters.json,created_at_utc,2026-07-26T10:31:21.888996+00:00
+bertopic_parameters.json,embedding_model,sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2
+bertopic_parameters.json,embedding_dimension,384
+bertopic_parameters.json,documents,1913
+bertopic_parameters.json,document_unit,news headline
+bertopic_parameters.json,umap.n_neighbors,15
+bertopic_parameters.json,umap.n_components,5
+bertopic_parameters.json,umap.min_dist,0.0
+bertopic_parameters.json,umap.metric,cosine
+bertopic_parameters.json,umap.random_state,20260726
+bertopic_parameters.json,hdbscan.min_cluster_size,19
+bertopic_parameters.json,hdbscan.min_samples,5
+bertopic_parameters.json,hdbscan.metric,euclidean
+bertopic_parameters.json,hdbscan.cluster_selection_method,eom
+bertopic_parameters.json,vectorizer.ngram_range,"[1, 2]"
+bertopic_parameters.json,vectorizer.min_df,3
+bertopic_parameters.json,vectorizer.max_df,0.9
+bertopic_parameters.json,vectorizer.stopword_count,59
+bertopic_parameters.json,python,3.11.9
+baseline_parameters.json,seed,20260726
+baseline_parameters.json,training_records,630
+baseline_parameters.json,validation_records,135
+baseline_parameters.json,test_records,135
+baseline_parameters.json,label_status,provisional weak supervision; no human gold standard
+baseline_parameters.json,models,"[""majority_class"", ""tfidf_logistic_regression"", ""tfidf_linear_svm""]"
+berturk_parameters.json,created_at_utc,2026-07-26T10:38:55.881147+00:00
+berturk_parameters.json,model,dbmdz/distilbert-base-turkish-cased
+berturk_parameters.json,architecture,frozen DistilBERTurk mean-pooled encoder + logistic regression probe
+berturk_parameters.json,fine_tuned,False
+berturk_parameters.json,max_length,128
+berturk_parameters.json,pooling,"attention-mask-aware mean pooling, L2 normalized"
+berturk_parameters.json,seed,20260726
+berturk_parameters.json,device,cpu
+berturk_parameters.json,torch,2.11.0+cpu
+berturk_parameters.json,python,3.11.9
+berturk_parameters.json,label_status,provisional weak supervision; no human gold standard

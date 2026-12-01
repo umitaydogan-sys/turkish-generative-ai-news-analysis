@@ -1,0 +1,2 @@
+﻿comparison,chi_square_p,degrees_of_freedom,cramers_v_bias_corrected,minimum_expected_cell,chi_square_assumptions_met,inferential_interpretation_permitted,interpretation_limit
+provisional_frame_by_year,0.02881439713254443,18,0.08500118273305204,1.6177777777777778,False,False,"Weak-supervision labels are not human-validated frames; minimum expected cell frequency is below 5, so the chi-square result is retained only as a diagnostic and must not be interpreted inferentially."

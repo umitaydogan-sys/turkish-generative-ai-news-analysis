@@ -1,0 +1,12 @@
+{
+  "seed": 20260726,
+  "training_records": 630,
+  "validation_records": 135,
+  "test_records": 135,
+  "label_status": "provisional weak supervision; no human gold standard",
+  "models": [
+    "majority_class",
+    "tfidf_logistic_regression",
+    "tfidf_linear_svm"
+  ]
+}

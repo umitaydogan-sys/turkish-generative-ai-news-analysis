@@ -1,0 +1,2 @@
+# Preserve exact distributed bytes so SHA-256 checks remain portable.
+* -text

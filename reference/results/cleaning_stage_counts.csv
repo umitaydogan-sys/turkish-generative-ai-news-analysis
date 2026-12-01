@@ -1,0 +1,4 @@
+﻿inclusion_status,exclusion_reason,records
+excluded,not_explicitly_about_generative_ai,1425
+excluded,not_probably_turkish,48
+included_pending_deduplication,,2066

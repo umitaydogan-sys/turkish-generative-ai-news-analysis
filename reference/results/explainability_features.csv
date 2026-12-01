@@ -1,0 +1,251 @@
+﻿model,class,direction,rank,feature,weight,method,interpretation_limit
+tfidf_linear_svm,culture_creativity,positive,1,sosyal,2.2304221498722967,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,culture_creativity,positive,2,fotoğraf,2.029784158484912,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,culture_creativity,positive,3,fotoğraflar,1.8319701494468643,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,culture_creativity,positive,4,oyun,1.7797400435327146,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,culture_creativity,positive,5,bulabiliyor,1.261704240582874,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,culture_creativity,positive,6,yaratıcısı,1.2584344600259918,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,culture_creativity,positive,7,nin yaratıcısı,1.2584344600259918,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,culture_creativity,positive,8,entegrasyonu,1.232644438240269,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,culture_creativity,positive,9,yeteneği,1.229438326045808,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,culture_creativity,positive,10,bu yapay,1.114959750261013,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,culture_creativity,positive,11,nsanlar,1.1123628552481983,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,culture_creativity,positive,12,medyada,1.0939590923601592,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,culture_creativity,positive,13,sosyal medyada,1.0939590923601592,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,culture_creativity,positive,14,nerede,1.0324855533140775,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,culture_creativity,positive,15,erotik,1.000694614775206,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,culture_creativity,negative,1,ne,-0.49799884155889973,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,culture_creativity,negative,2,nedir,-0.4436656627080406,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,culture_creativity,negative,3,yi,-0.4345319780334041,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,culture_creativity,negative,4,geldi,-0.4282250033335326,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,culture_creativity,negative,5,geliyor,-0.42389025141509556,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,culture_creativity,negative,6,bile,-0.38919829161409364,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,culture_creativity,negative,7,olan,-0.3758258844937307,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,culture_creativity,negative,8,chatgpt yi,-0.3669301668352837,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,culture_creativity,negative,9,konuşmaları,-0.3448322121935745,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,culture_creativity,negative,10,google,-0.32328634970851033,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,economic_opportunity,positive,1,ücretsiz,3.389251816450712,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,economic_opportunity,positive,2,ücretli,1.786008550846668,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,economic_opportunity,positive,3,yatırım,1.6608443004033309,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,economic_opportunity,positive,4,milyar,1.6348093185125094,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,economic_opportunity,positive,5,reklam,1.6229679554827576,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,economic_opportunity,positive,6,geliri,1.5491834025646711,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,economic_opportunity,positive,7,abonelik,1.5254608108266348,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,economic_opportunity,positive,8,ücret,1.4681592735691726,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,economic_opportunity,positive,9,dolar,1.18375211002988,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,economic_opportunity,positive,10,yi geliştiren,1.0429466287782538,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,economic_opportunity,positive,11,geliştiren,1.0429466287782538,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,economic_opportunity,positive,12,samsung,0.9294969826280781,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,economic_opportunity,positive,13,hassas,0.9245160882515164,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,economic_opportunity,positive,14,fiyatları,0.8575554356856636,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,economic_opportunity,positive,15,içi,0.7844171807969663,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,economic_opportunity,negative,1,geliştiren openai,-0.6396550744712894,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,economic_opportunity,negative,2,bir,-0.561265033313909,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,economic_opportunity,negative,3,üniversite,-0.5202050290397368,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,economic_opportunity,negative,4,ai,-0.5052409198023096,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,economic_opportunity,negative,5,da,-0.5021691517955068,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,economic_opportunity,negative,6,yeni,-0.4935048212800637,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,economic_opportunity,negative,7,12,-0.48336205477986205,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,economic_opportunity,negative,8,türkiye de,-0.47934116255338755,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,economic_opportunity,negative,9,getirecek,-0.4480505160478067,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,economic_opportunity,negative,10,openai ın,-0.4249899076354805,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,education_learning,positive,1,okullarda,1.8753934571590571,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,education_learning,positive,2,üniversiteler,1.803214240875446,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,education_learning,positive,3,eğitim,1.6615772099206687,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,education_learning,positive,4,getirecek,1.612920627738887,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,education_learning,positive,5,kullanarak,1.5764107697483252,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,education_learning,positive,6,üniversite,1.574267222866246,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,education_learning,positive,7,akıl,1.4011567819157063,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,education_learning,positive,8,zekaya karşı,1.3578907203440895,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,education_learning,positive,9,mı,1.3493509359704263,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,education_learning,positive,10,rehberi,1.199294659227978,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,education_learning,positive,11,yks,1.0939610744982737,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,education_learning,positive,12,sınavını geçti,1.0665751885949177,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,education_learning,positive,13,sınavını,1.0665751885949177,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,education_learning,positive,14,zeka chatgpt,1.0601153913396706,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,education_learning,positive,15,dünya,1.0571873614243414,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,education_learning,negative,1,zekaya sahip,-0.7327524848972485,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,education_learning,negative,2,sahip,-0.673794095929774,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,education_learning,negative,3,tanıtıldı,-0.5331502866494519,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,education_learning,negative,4,ölüm,-0.47528474955944855,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,education_learning,negative,5,suçlanıyor,-0.4723730234011925,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,education_learning,negative,6,davası,-0.45211106205396734,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,education_learning,negative,7,öğretmenlere,-0.44349988284733494,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,education_learning,negative,8,claude,-0.44098893727258853,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,education_learning,negative,9,özellik geldi,-0.43945265099754144,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,education_learning,negative,10,tl,-0.437626890636938,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,ethics_rights,positive,1,gizlilik,1.7940326606104864,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,ethics_rights,positive,2,hakkında,1.7812838407170457,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,ethics_rights,positive,3,telif,1.7197125703958502,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,ethics_rights,positive,4,gibi,1.2036189213047173,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,ethics_rights,positive,5,zeka da,1.1225693094908933,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,ethics_rights,positive,6,endişe verici,1.076941834303653,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,ethics_rights,positive,7,endişe,1.076941834303653,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,ethics_rights,positive,8,verici,1.076941834303653,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,ethics_rights,positive,9,karar,1.0753783052156867,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,ethics_rights,positive,10,zekası,0.9045035772668825,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,ethics_rights,positive,11,yapay zekası,0.9045035772668825,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,ethics_rights,positive,12,ın gemini,0.8968970499795583,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,ethics_rights,positive,13,zeka aracı,0.8930119447482178,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,ethics_rights,positive,14,özellik geldi,0.872429151331554,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,ethics_rights,positive,15,şarkı,0.763304453043428,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,ethics_rights,negative,1,zekası gemini,-0.6774900091316806,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,ethics_rights,negative,2,zekâ,-0.5809742400710459,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,ethics_rights,negative,3,yapay zekâ,-0.5809742400710459,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,ethics_rights,negative,4,kullanıcısı,-0.5251982222934091,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,ethics_rights,negative,5,veriyor,-0.5251982222934091,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,ethics_rights,negative,6,fazla,-0.482939967680539,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,ethics_rights,negative,7,artık,-0.4482540460222165,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,ethics_rights,negative,8,chatgpt,-0.40980553709130974,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,ethics_rights,negative,9,chatgpt gibi,-0.38179801085781107,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,ethics_rights,negative,10,nasıl,-0.33900424472177215,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,other_mixed,positive,1,chatgpt,0.913848878743392,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,other_mixed,positive,2,whatsapp,0.848291315432949,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,other_mixed,positive,3,gemini ile,0.7998447330945515,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,other_mixed,positive,4,google,0.7700074604530327,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,other_mixed,positive,5,claude,0.7571716449083074,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,other_mixed,positive,6,entegre,0.748523462085612,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,other_mixed,positive,7,türk,0.7352288380056284,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,other_mixed,positive,8,uygulaması,0.6771720640270954,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,other_mixed,positive,9,görsel,0.651962219817745,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,other_mixed,positive,10,gerçek,0.6468559248612227,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,other_mixed,positive,11,en,0.626425010972102,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,other_mixed,positive,12,karşınızda,0.6033802542885627,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,other_mixed,positive,13,çin,0.5870592839732796,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,other_mixed,positive,14,abd,0.5798678304758419,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,other_mixed,positive,15,gereken,0.5177535606427836,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,other_mixed,negative,1,ücretsiz,-1.3676369845455367,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,other_mixed,negative,2,duyurdu,-1.117767088293425,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,other_mixed,negative,3,özellikleri,-0.8868579629752644,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,other_mixed,negative,4,fotoğraf,-0.839807502305393,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,other_mixed,negative,5,rakip,-0.8316379451043917,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,other_mixed,negative,6,erişim,-0.7947459577904846,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,other_mixed,negative,7,değişti,-0.7518817636364614,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,other_mixed,negative,8,özellik,-0.7423000187642272,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,other_mixed,negative,9,yeni,-0.7411462719074204,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,other_mixed,negative,10,değişiyor,-0.7223045573130751,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,regulation_governance,positive,1,bedava,1.8468320473005801,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,regulation_governance,positive,2,bunları,1.8173498818621296,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,regulation_governance,positive,3,dava,1.6472258225283505,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,regulation_governance,positive,4,bu,1.5344635720042101,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,regulation_governance,positive,5,kullanıyor,1.4912597340134073,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,regulation_governance,positive,6,daha,1.4096685709934504,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,regulation_governance,positive,7,düzenleme,1.3785646180299715,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,regulation_governance,positive,8,davası,1.2995098080906315,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,regulation_governance,positive,9,suçlanıyor,1.2098281765256205,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,regulation_governance,positive,10,oldu,1.0887906812850976,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,regulation_governance,positive,11,para,1.0883647447508236,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,regulation_governance,positive,12,den yeni,1.0597012007739706,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,regulation_governance,positive,13,sohbet,1.058897465571621,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,regulation_governance,positive,14,tamam,1.0219402500349595,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,regulation_governance,positive,15,gemini for,0.9762326654951212,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,regulation_governance,negative,1,için,-0.6597977191135218,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,regulation_governance,negative,2,ağır,-0.5412543292226027,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,regulation_governance,negative,3,demenin,-0.5412543292226027,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,regulation_governance,negative,4,kadar,-0.509230406358301,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,regulation_governance,negative,5,yi,-0.5016974699907311,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,regulation_governance,negative,6,chatgpt yi,-0.4728532278004618,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,regulation_governance,negative,7,gpt,-0.4701731601252481,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,regulation_governance,negative,8,ne,-0.4692935205395896,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,regulation_governance,negative,9,bu yapay,-0.44971262744068635,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,regulation_governance,negative,10,verdi,-0.4237969978200834,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,science_health,positive,1,sağlık,1.9475238763674976,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,science_health,positive,2,bilim,1.6726245436085716,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,science_health,positive,3,soruldu,1.5107727041109815,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,science_health,positive,4,araştırma,1.1775165160089254,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,science_health,positive,5,cinsel,1.1721924047452081,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,science_health,positive,6,içinde,1.0214742169657738,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,science_health,positive,7,koydu,1.008802821701115,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,science_health,positive,8,doktor,1.008802821701115,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,science_health,positive,9,bulamadı,1.008802821701115,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,science_health,positive,10,insan,1.0040680152567651,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,science_health,positive,11,yönelik,0.9958998916520684,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,science_health,positive,12,hukuk,0.9832404200603903,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,science_health,positive,13,gpt ile,0.9485048457425967,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,science_health,positive,14,iyi,0.9381220500468455,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,science_health,positive,15,17,0.8928468062477011,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,science_health,negative,1,chatgpt,-0.5938342885528709,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,science_health,negative,2,başladı,-0.47967684257752147,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,science_health,negative,3,peki,-0.4639430843209179,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,science_health,negative,4,geliştiriciler,-0.43183962923676034,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,science_health,negative,5,ile tanışın,-0.4318396292367603,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,science_health,negative,6,tanışın,-0.4122714270452265,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,science_health,negative,7,chatgpt den,-0.3562213966110147,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,science_health,negative,8,yi,-0.34602831710334137,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,science_health,negative,9,yatırım,-0.3328173388330022,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,science_health,negative,10,chatgpt nin,-0.3159400734676001,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,security_misinformation,positive,1,güvenlik,1.914247659778057,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,security_misinformation,positive,2,neden,1.8705790574851793,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,security_misinformation,positive,3,eşine,1.8692174413694744,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,security_misinformation,positive,4,güvenliği,1.7649090437994217,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,security_misinformation,positive,5,verileri,1.0653079676078685,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,security_misinformation,positive,6,llm,0.9867037474458649,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,security_misinformation,positive,7,verdi,0.9124832553404122,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,security_misinformation,positive,8,kişinin,0.8955454753338018,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,security_misinformation,positive,9,sohbetleri,0.7782131847710384,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,security_misinformation,positive,10,gündem,0.7754533159802377,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,security_misinformation,positive,11,20,0.7646290368173297,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,security_misinformation,positive,12,olabilir,0.7118403894946734,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,security_misinformation,positive,13,haberleri,0.6764734645130207,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,security_misinformation,positive,14,chatgpt ye,0.6427998998999609,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,security_misinformation,positive,15,milyon,0.6274473445465227,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,security_misinformation,negative,1,google yapay,-0.7006274207212321,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,security_misinformation,negative,2,bunları,-0.6348955345708055,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,security_misinformation,negative,3,riski,-0.6348955345708055,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,security_misinformation,negative,4,yeni,-0.4703775079344116,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,security_misinformation,negative,5,gemini,-0.38788311504899814,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,security_misinformation,negative,6,akıl,-0.3511580563309969,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,security_misinformation,negative,7,openai,-0.34351420411066175,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,security_misinformation,negative,8,google,-0.3372704852001457,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,security_misinformation,negative,9,telefon,-0.2841358312027852,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,security_misinformation,negative,10,apple,-0.26706704068242565,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,technological_innovation,positive,1,duyurdu,2.566330676702726,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,technological_innovation,positive,2,özellikleri,1.7341105167719022,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,technological_innovation,positive,3,rakip,1.6912299510157582,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,technological_innovation,positive,4,robot,1.4417810092654548,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,technological_innovation,positive,5,özellikler,1.4068416619399184,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,technological_innovation,positive,6,özellik,1.3872323588106872,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,technological_innovation,positive,7,yeni özellik,1.3859850565655436,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,technological_innovation,positive,8,güncellemesi,1.364783573755193,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,technological_innovation,positive,9,tanıttı,1.291974315919832,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,technological_innovation,positive,10,teknoloji,1.251286767923478,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,technological_innovation,positive,11,geliştiriciler,1.220387435319631,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,technological_innovation,positive,12,robotik,1.2124010733187816,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,technological_innovation,positive,13,robotu,1.0828036490524429,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,technological_innovation,positive,14,sohbet robotu,1.0822733277755447,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,technological_innovation,positive,15,ler,0.9313425537153871,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,technological_innovation,negative,1,olarak,-0.7381919173365165,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,technological_innovation,negative,2,bir özellik,-0.6994610418913287,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,technological_innovation,negative,3,chatgpt ile,-0.6255959113607511,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,technological_innovation,negative,4,ücretsiz,-0.6254809516484764,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,technological_innovation,negative,5,chatgpt,-0.6120618143876609,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,technological_innovation,negative,6,mi,-0.5929291982483992,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,technological_innovation,negative,7,özelliği,-0.548910628437723,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,technological_innovation,negative,8,bilim,-0.5175172159393417,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,technological_innovation,negative,9,openai den,-0.49825756021662165,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,technological_innovation,negative,10,gibi bir,-0.45082910315457586,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,work_employment,positive,1,erişim,1.7409837567666047,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,work_employment,positive,2,meslekler,1.726412630977055,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,work_employment,positive,3,değişiyor,1.612881493806221,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,work_employment,positive,4,bırakacak,1.581778882429014,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,work_employment,positive,5,değişti,1.5372646766477793,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,work_employment,positive,6,kişiselleştirilmiş,1.306915567788725,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,work_employment,positive,7,geçmişini,1.305892985176056,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,work_employment,positive,8,sohbet geçmişini,1.305892985176056,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,work_employment,positive,9,ses,1.239345967236383,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,work_employment,positive,10,kullanıcısı,1.2297187376771435,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,work_employment,positive,11,fazla,1.1697905891287617,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,work_employment,positive,12,sunuyor,1.1436268257027207,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,work_employment,positive,13,zeka gemini,1.0745930083064517,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,work_employment,positive,14,konuşmaları,1.0641018479313626,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,work_employment,positive,15,erişim sorunu,0.9625039679538945,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,work_employment,negative,1,ücretsiz,-0.6689000269063716,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,work_employment,negative,2,nedir,-0.664869813813654,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,work_employment,negative,3,openai ceo,-0.6424500299256679,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,work_employment,negative,4,google ın,-0.5652047557287635,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,work_employment,negative,5,etti,-0.5627592118382354,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,work_employment,negative,6,erotik,-0.5582780373687984,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,work_employment,negative,7,kimdir,-0.5402782399023383,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,work_employment,negative,8,bu yapay,-0.5311477313301777,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,work_employment,negative,9,hamle,-0.5165875769568279,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
+tfidf_linear_svm,work_employment,negative,10,yılda,-0.5149678558991027,linear_coefficient_feature_importance,Labels are weakly supervised; feature importance does not establish causal influence.
